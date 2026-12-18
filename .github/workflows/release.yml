@@ -27,7 +27,7 @@ jobs:
         run: |
           gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 ||
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "Jiwa $TAG" \
-            --notes "Voice control in Hindi, English and Hinglish. Choose Jiwa-Windows-Setup.exe for Windows x64, Jiwa-Windows-Portable.zip for portable use, or Jiwa-Mac-AppleSilicon.dmg for Apple silicon. Windows builds are unsigned and Mac builds are not notarized. See the README for setup."
+            --notes "Voice control in Hindi, English, Hinglish, Bangla and Banglish. Choose Jiwa-Windows-Setup.exe for Windows x64, Jiwa-Windows-Portable.zip for portable use, or Jiwa-Mac-AppleSilicon.dmg for Apple silicon. Windows builds are unsigned and Mac builds are not notarized. See the README for setup."
 
   windows:
     needs: release

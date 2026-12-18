@@ -2,12 +2,15 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { language, translate, translateDocument } = require("../app/i18n");
 
-test("Korean regional variants select Korean and unsupported UI locales fall back to English", () => {
+test("Bangla and Korean regional variants select their UI and unsupported locales fall back to English", () => {
+  for (const locale of ["bn", "bn-BD", "bn_IN", "BN-bd"])
+    assert.equal(language(locale), "bn");
   for (const locale of ["ko", "ko-KR", "ko_KR", "KO-kp"])
     assert.equal(language(locale), "ko");
-  for (const locale of ["en", "ja-JP", "kok", undefined])
+  for (const locale of ["en", "ja-JP", "kok", "bng", undefined])
     assert.equal(language(locale), "en");
   assert.equal(translate("en", "Start listening"), "Start listening");
+  assert.equal(translate("bn", "Start listening"), "শোনা শুরু করুন");
   assert.equal(translate("ko", "Start listening"), "듣기 시작");
   assert.equal(translate("ko", "External diagnostic"), "External diagnostic");
 });
@@ -34,6 +37,7 @@ test("privacy notices name who receives what, and keep a diagnostic as it is", (
   const notice =
     "Your voice and screen go to {service} until you stop. This can cost money.";
   for (const [locale, privacy, allow] of [
+    ["bn", /বন্ধ না করা পর্যন্ত.*Google.*খরচ/, "অনুমতি দিন"],
     ["ko", /중지할 때까지 음성과 화면.*Google.*요금/, "허용"],
     ["zh-Hans", /停止之前，声音和屏幕.*Google.*费用/, "允许"],
     ["zh-Hant", /停止之前，聲音和螢幕.*Google.*費用/, "允許"],
@@ -73,6 +77,7 @@ test("static localization updates text and ARIA, but not option values or script
     querySelectorAll: () => [element],
   };
   for (const [locale, settings, voice] of [
+    ["bn", "সেটিংস", "শোনা শুরু করুন"],
     ["ko", "설정", "듣기 시작"],
     ["zh-Hans", "设置", "开始聆听"],
     ["zh-Hant", "設定", "開始聆聽"],

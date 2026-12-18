@@ -59,6 +59,15 @@
     "working": "কাজ চলছে",
     "done": "হয়েছে"
   },
+  "bn-Latn": {
+    "down": ["niche scroll koro", "niche scroll korun"],
+    "up": ["upore scroll koro", "upore scroll korun"],
+    "calculator": ["calculator kholo", "calculator khulun"],
+    "browser": ["browser kholo", "browser khulun"],
+    "listening": "shunchi",
+    "working": "kaj cholche",
+    "done": "hoye geche"
+  },
   "ca": {
     "down": "Desplaça’t cap avall",
     "up": "Desplaça’t cap amunt",

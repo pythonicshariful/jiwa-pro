@@ -6,7 +6,7 @@
 
 **Bolo. Jiwa kar dega.**
 
-Control your desktop in **Hindi, English or Hinglish**. Ask Jiwa to open an app, type a note or scroll through a page while you keep your hands free.
+Control your desktop in **Hindi, English, Hinglish, Bangla or Banglish**. Ask Jiwa to open an app, type a note or scroll through a page while you keep your hands free.
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Windows-Setup.exe)
 [![Mac releases](https://img.shields.io/badge/Releases-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AryaBandhu/jiwa/releases/latest)
@@ -33,6 +33,7 @@ The Windows build is unsigned and the Mac build is not notarized. Check the sour
 
 - 🎙️ **Hands-free voice.** Say **"Hey Jiwa"**, **"Hello Jiwa"** or **"Okay Jiwa"**. A soft chime tells you it's listening. Then just talk.
 - 🇮🇳 **Hindi, English, Hinglish.** *"YouTube kholo aur lofi music search karo"* works as well as *"Open YouTube and search lofi music"*. Pick **Hinglish** under Settings → Language and replies come back in Hinglish.
+- 🇧🇩 **Bangla and Banglish.** *"ইউটিউব খোলো আর lofi music সার্চ করো"* and *"YouTube kholo ar lofi music search koro"* both work. Pick **বাংলা (Bangla)** under Settings → Language for replies in Bengali script, or **Banglish** for replies in Latin letters. A Bangla system language also switches the app interface to Bangla.
 - 👀 **Sees your screen.** Jiwa looks at what's on screen and finds the right button, link or search box by name.
 - 🖱️ **Clicks like a human.** The pointer moves on a natural curve and lands in the middle of the control. If the page changes or a click does nothing, Jiwa looks again and tries another way.
 - 🙌 **No popups to click.** In hands-free mode Jiwa doesn't stop to ask for approval. Press **Esc** or the **Stop** button at any time.
@@ -48,6 +49,7 @@ The Windows build is unsigned and the Mac build is not notarized. Check the sour
    - *"Notepad kholo aur likho: kal meeting 10 baje hai"*
    - *"Is page ko neeche scroll karo"*
    - *"Chrome mein naya tab kholo aur weather search karo"*
+   - *"নিচে স্ক্রল করো"* / *"niche scroll koro"*
 
 ## Screenshots
 

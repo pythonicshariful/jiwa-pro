@@ -749,6 +749,762 @@ const korean = {
     "로컬 모델이 {seconds}초 안에 응답하지 않았습니다. 더 작은 모델을 사용하거나 요청을 줄여 보세요.",
 };
 
+const bengali = {
+  "Opensky did the first part, but can’t tell if it’s finished. Check the screen, then ask for the next step.":
+    "Opensky প্রথম অংশটা করেছে, কিন্তু শেষ হয়েছে কি না বুঝতে পারছে না। স্ক্রিন দেখুন, তারপর পরের ধাপের জন্য বলুন।",
+  "Your voice and screen go to {service} until you stop. This can cost money.":
+    "আপনি বন্ধ না করা পর্যন্ত আপনার কণ্ঠস্বর ও স্ক্রিন {service}-এ যাবে। এতে খরচ হতে পারে।",
+  "Encrypted on {computer}. Only ever sent to Google. On its free plan, Google may use what you send to improve its products.":
+    "{computer}-এ এনক্রিপ্ট করা। শুধু Google-এই পাঠানো হয়। ফ্রি প্ল্যানে আপনি যা পাঠান, Google তা তার পণ্য উন্নত করতে ব্যবহার করতে পারে।",
+  "Checking for updates…": "আপডেট খোঁজা হচ্ছে…",
+  "Opensky is up to date": "Opensky হালনাগাদ আছে",
+  "You’re running {version}. No newer compatible download is available.":
+    "আপনি {version} চালাচ্ছেন। এর চেয়ে নতুন, মানানসই কোনো ডাউনলোড নেই।",
+  "Opensky {version} is available": "Opensky {version} পাওয়া যাচ্ছে",
+  "Review the update or install it later from the tray.":
+    "আপডেটটি দেখুন, অথবা পরে tray থেকে ইনস্টল করুন।",
+  "Current version {version}. Download the update now? You’ll choose when to restart.":
+    "বর্তমান সংস্করণ {version}। এখনই আপডেট ডাউনলোড করবেন? কখন রিস্টার্ট করবেন, তা আপনিই ঠিক করবেন।",
+  "Current version {version}. Open the release page to update this installation manually.":
+    "বর্তমান সংস্করণ {version}। এই ইনস্টলেশন নিজে আপডেট করতে রিলিজ পেজ খুলুন।",
+  "Update downloaded": "আপডেট ডাউনলোড হয়েছে",
+  "Stop what Opensky is doing, then check for updates again to restart.":
+    "Opensky যা করছে তা থামান, তারপর রিস্টার্ট করতে আবার আপডেট খুঁজুন।",
+  "Opensky {version} is ready": "Opensky {version} প্রস্তুত",
+  "A session is active": "একটি সেশন চলছে",
+  "Stop the session before restarting.": "রিস্টার্টের আগে সেশনটি থামান।",
+  "Couldn’t complete the update": "আপডেটটি সম্পূর্ণ করা যায়নি",
+  "Check your connection or download a release from GitHub.":
+    "আপনার সংযোগ দেখুন, অথবা GitHub থেকে একটি রিলিজ ডাউনলোড করুন।",
+  "Download update": "আপডেট ডাউনলোড করুন",
+  "View release": "রিলিজ দেখুন",
+  "View releases": "রিলিজগুলো দেখুন",
+  "ChatGPT isn’t connected yet": "ChatGPT এখনো সংযুক্ত হয়নি",
+  "Nothing has changed. You can try again or choose another way.":
+    "কিছুই বদলায়নি। আবার চেষ্টা করতে পারেন, অথবা অন্য উপায় বেছে নিতে পারেন।",
+  "Sign in": "সাইন ইন করুন",
+  "Choose another way": "অন্য উপায় বেছে নিন",
+  "Add the ChatGPT connector": "ChatGPT connector যোগ করুন",
+  "A small helper from OpenAI": "OpenAI-এর ছোট একটি সহায়ক",
+  "Opens in your browser": "আপনার ব্রাউজারে খোলে",
+  "Pick the best model on your plan": "আপনার প্ল্যানের সেরা মডেলটি বেছে নিন",
+  "Needs to see the screen and answer quickly":
+    "স্ক্রিন দেখতে ও দ্রুত উত্তর দিতে পারতে হবে",
+  "Connecting ChatGPT": "ChatGPT সংযুক্ত করা হচ্ছে",
+  "Opensky handles each of these for you.":
+    "Opensky এগুলোর প্রতিটিই আপনার জন্য সামলে নেয়।",
+  "{done} of {total} MB": "{done} / {total} MB",
+  "{done} of {total} GB": "{done} / {total} GB",
+  Added: "যোগ করা হয়েছে",
+  "ChatGPT is connected": "ChatGPT সংযুক্ত হয়েছে",
+  "Opensky picked {model}. You can change it in Settings.":
+    "Opensky {model} বেছে নিয়েছে। Settings-এ গিয়ে বদলাতে পারবেন।",
+  "Enough memory": "যথেষ্ট মেমোরি আছে",
+  "Enough storage": "যথেষ্ট স্টোরেজ আছে",
+  "Good at questions and simple steps. ChatGPT does better at longer tasks.":
+    "প্রশ্ন ও সহজ ধাপে ভালো। লম্বা কাজে ChatGPT আরও ভালো করে।",
+  Download: "ডাউনলোড করুন",
+  "Private on {computer}": "{computer}-এই ব্যক্তিগত",
+  "Your screen and voice stay here. Works offline once downloaded.":
+    "আপনার স্ক্রিন ও কণ্ঠ এখানেই থাকে। ডাউনলোডের পর অফলাইনেও চলে।",
+  "Needs {size} GB": "{size} GB লাগবে",
+  "Needs {size} GB free": "{size} GB খালি জায়গা লাগবে",
+  "Free {size} GB, then check again": "{size} GB খালি করুন, তারপর আবার দেখুন",
+  "{size} GB free": "{size} GB খালি আছে",
+  "Continue while it downloads": "ডাউনলোড চলার সময়ই এগিয়ে যান",
+  Checking: "যাচাই করা হচ্ছে",
+  "The download stopped. What’s here is kept. Check your internet connection, then carry on.":
+    "ডাউনলোড থেমে গেছে। যা এসেছে তা রাখা হয়েছে। ইন্টারনেট সংযোগ দেখে আবার চালিয়ে যান।",
+  "Check again": "আবার দেখুন",
+  Resume: "আবার শুরু করুন",
+  "This needs the Opensky app for macOS or Windows. Connect Ollama or another server instead.":
+    "এর জন্য macOS বা Windows-এর Opensky অ্যাপ লাগবে। বরং Ollama বা অন্য কোনো সার্ভার সংযুক্ত করুন।",
+  "This model needs more memory than {computer} has. ChatGPT or an API key works well here.":
+    "এই মডেলের {computer}-এ যা আছে তার চেয়ে বেশি মেমোরি লাগবে। এখানে ChatGPT বা API key ভালো চলবে।",
+  "Paste a key": "একটি key পেস্ট করুন",
+  "Checking…": "যাচাই করা হচ্ছে…",
+  "Not accepted": "গ্রহণ করা হয়নি",
+  "Encrypted on {computer}. Only ever sent to {service}, never to Opensky.":
+    "{computer}-এ এনক্রিপ্ট করা। শুধু {service}-এই পাঠানো হয়, কখনো Opensky-তে নয়।",
+  "Encrypted on {computer}. Only ever sent to the service it belongs to.":
+    "{computer}-এ এনক্রিপ্ট করা। শুধু যে সার্ভিসের, সেখানেই পাঠানো হয়।",
+  "A few services use keys like this. Which one is yours from?":
+    "কয়েকটি সার্ভিস এমন key ব্যবহার করে। আপনারটা কোনটির?",
+  "Opensky doesn’t recognize this key. It works with keys from":
+    "Opensky এই key চিনতে পারছে না। এটি যাদের key দিয়ে চলে:",
+  "Works with keys from these. Choose one to get a key.":
+    "এদের key দিয়ে চলে। key পেতে একটি বেছে নিন।",
+  "Paste your API key": "আপনার API key পেস্ট করুন",
+  "Opensky works out who it’s from and suggests a model. You’ll find more in Settings.":
+    "Opensky বুঝে নেবে এটি কার, আর একটি মডেল সাজেস্ট করবে। আরও পাবেন Settings-এ।",
+  "Server address": "সার্ভারের ঠিকানা",
+  "Key, only if your server needs one": "Key, শুধু আপনার সার্ভারে লাগলে",
+  Connect: "সংযুক্ত করুন",
+  "This address isn’t encrypted. Fine at home, but others on a shared network could see what’s sent.":
+    "এই ঠিকানাটি এনক্রিপ্ট করা নয়। বাড়িতে ঠিক আছে, তবে শেয়ার করা নেটওয়ার্কে অন্যরা পাঠানো তথ্য দেখতে পারে।",
+  "Your screen and requests go only to this address. Voice stays on {computer}.":
+    "আপনার স্ক্রিন ও অনুরোধ শুধু এই ঠিকানাতেই যাবে। কণ্ঠ {computer}-এই থাকবে।",
+  Testing: "পরীক্ষা করা হচ্ছে",
+  Connected: "সংযুক্ত হয়েছে",
+  "Can see your screen. Passed a quick test.":
+    "আপনার স্ক্রিন দেখতে পারে। ছোট একটি পরীক্ষায় উত্তীর্ণ হয়েছে।",
+  "Can’t see pictures, so it can’t help on screen.":
+    "ছবি দেখতে পারে না, তাই স্ক্রিনে সাহায্য করতে পারবে না।",
+  "Not tested yet.": "এখনো পরীক্ষা করা হয়নি।",
+  "No answer from this address.": "এই ঠিকানা থেকে কোনো উত্তর আসেনি।",
+  "No answer": "কোনো উত্তর নেই",
+  "Not connected": "সংযুক্ত নয়",
+  "Nothing answered there. Check that the server is on, allows connections from other computers, and is on the same network.":
+    "ওখানে কিছুই সাড়া দেয়নি। দেখুন সার্ভার চালু আছে কি না, অন্য কম্পিউটার থেকে সংযোগ নেয় কি না, আর একই নেটওয়ার্কে আছে কি না।",
+  "Anything that speaks the OpenAI API works, like Ollama, LM Studio or vLLM.":
+    "OpenAI API বোঝে এমন যেকোনো কিছুই চলবে, যেমন Ollama, LM Studio বা vLLM।",
+  "Off. Opensky can explain and point, but can’t click.":
+    "বন্ধ। Opensky বোঝাতে ও দেখিয়ে দিতে পারে, কিন্তু ক্লিক করতে পারে না।",
+  "Off. Opensky can’t find things on your screen.":
+    "বন্ধ। Opensky আপনার স্ক্রিনে জিনিস খুঁজে পাচ্ছে না।",
+  "Continue for now": "আপাতত এগিয়ে যান",
+  "Open System Settings": "System Settings খুলুন",
+  "Choose a screen": "একটি স্ক্রিন বেছে নিন",
+  "Open it from the tray": "tray থেকে খুলুন",
+  "Other apps already use the usual shortcuts. You can choose your own keys in Settings.":
+    "অন্য অ্যাপগুলো ইতিমধ্যে সাধারণ শর্টকাটগুলো ব্যবহার করছে। Settings-এ নিজের key বেছে নিতে পারবেন।",
+  "Call it from anywhere": "যেকোনো জায়গা থেকে ডাকুন",
+  "Press {keys} together.": "{keys} একসঙ্গে চাপুন।",
+  "Try it for real": "সত্যিই করে দেখুন",
+  "Follow the panel on your desktop.": "আপনার ডেস্কটপের প্যানেলটি অনুসরণ করুন।",
+  "Voice through {service}": "{service}-এর মাধ্যমে কণ্ঠ",
+  "Voice on {computer}": "{computer}-এ কণ্ঠ",
+  "Voice is off.": "Voice বন্ধ আছে।",
+  "No AI yet.": "এখনো কোনো AI নেই।",
+  "Screen access": "স্ক্রিন অ্যাক্সেস",
+  "Screen access is off.": "স্ক্রিন অ্যাক্সেস বন্ধ আছে।",
+  "Opensky is ready": "Opensky প্রস্তুত",
+  "Press {keys} whenever you need it. It’s also in your menu bar and Dock.":
+    "যখনই দরকার, {keys} চাপুন। এটি আপনার menu bar ও Dock-এও আছে।",
+  "Press {keys} whenever you need it. It’s also in your tray and taskbar.":
+    "যখনই দরকার, {keys} চাপুন। এটি আপনার tray ও taskbar-এও আছে।",
+  "Open it from the tray whenever you need it.": "যখনই দরকার, tray থেকে খুলুন।",
+  "Start using Opensky": "Opensky ব্যবহার শুরু করুন",
+  "Voice couldn’t start. You can skip this and type, then try again later.":
+    "Voice চালু করা যায়নি। এটি এড়িয়ে টাইপ করতে পারেন, পরে আবার চেষ্টা করুন।",
+  "Heard {words}. Now try {phrase}.": "শুনেছে {words}। এবার {phrase} বলে দেখুন।",
+  "It heard you": "এটি আপনার কথা শুনেছে",
+  "That happened on {computer}. The sound was never saved or sent.":
+    "সেটি {computer}-এই হয়েছে। শব্দটি কখনো সংরক্ষণ বা পাঠানো হয়নি।",
+  "There it is": "এই যে, এখানে",
+  "Same keys to hide it. You can pick a different shortcut in Settings.":
+    "লুকাতে একই key চাপুন। Settings-এ অন্য শর্টকাট বেছে নিতে পারবেন।",
+  "No answer, so Opensky stopped": "উত্তর না পেয়ে Opensky থেমে গেছে",
+  Stopped: "থামানো হয়েছে",
+  "Opensky waits 24 seconds, then cancels to be safe.":
+    "নিরাপত্তার জন্য Opensky 24 সেকেন্ড অপেক্ষা করে, তারপর বাতিল করে দেয়।",
+  "Everything is still as it was, in case you cancelled by accident.":
+    "ভুল করে বাতিল করে থাকলে, সবকিছু আগের মতোই আছে।",
+  Discard: "বাদ দিন",
+  "Ask me again": "আবার জিজ্ঞেস করুন",
+  "Did that work?": "কাজ হয়েছে কি?",
+  "Opensky clicked, but nothing on screen changed. It stopped so it doesn’t click twice.":
+    "Opensky ক্লিক করেছে, কিন্তু স্ক্রিনে কিছুই বদলায়নি। দুবার ক্লিক না করতে এটি থেমে গেছে।",
+  "Look again": "আবার দেখুন",
+  "Getting Opensky {version}": "Opensky {version} আনা হচ্ছে",
+  "It restarts in a few seconds and keeps your settings.":
+    "কয়েক সেকেন্ডে রিস্টার্ট হবে, আর আপনার settings থেকে যাবে।",
+  Restart: "রিস্টার্ট করুন",
+  "Setup isn’t finished": "সেটআপ শেষ হয়নি",
+  "Some access is off": "কিছু অ্যাক্সেস বন্ধ আছে",
+  "Moving the mouse": "মাউস সরানো হচ্ছে",
+  Clicking: "ক্লিক করা হচ্ছে",
+  Typing: "টাইপ করা হচ্ছে",
+  "Pressing keys": "key চাপা হচ্ছে",
+  Scrolling: "স্ক্রল করা হচ্ছে",
+  "Taking a screenshot": "স্ক্রিনশট নেওয়া হচ্ছে",
+  Recording: "রেকর্ড করা হচ্ছে",
+  Thinking: "ভাবছে",
+  "Checking the result": "ফলাফল যাচাই করা হচ্ছে",
+  "Connecting to ChatGPT": "ChatGPT-তে সংযুক্ত করা হচ্ছে",
+  "There isn’t enough free space for the ChatGPT connector.":
+    "ChatGPT connector-এর জন্য যথেষ্ট খালি জায়গা নেই।",
+  "The ChatGPT connector didn’t arrive intact, so Opensky threw it away. Try again.":
+    "ChatGPT connector অক্ষত অবস্থায় পৌঁছায়নি, তাই Opensky সেটি ফেলে দিয়েছে। আবার চেষ্টা করুন।",
+  "The ChatGPT connector couldn’t be downloaded. Check your internet connection.":
+    "ChatGPT connector ডাউনলোড করা যায়নি। আপনার ইন্টারনেট সংযোগ দেখুন।",
+  "Sign-in timed out. Try again.":
+    "সাইন-ইনের সময় শেষ হয়ে গেছে। আবার চেষ্টা করুন।",
+  "Sign-in was cancelled.": "সাইন-ইন বাতিল করা হয়েছে।",
+  "Sign-in cancelled.": "সাইন-ইন বাতিল হয়েছে।",
+  "Turn on Voice first.": "আগে Voice চালু করুন।",
+  "That setting couldn’t be changed.": "সেই সেটিংটি বদলানো যায়নি।",
+  "Opensky couldn’t see the screen.": "Opensky স্ক্রিন দেখতে পায়নি।",
+  "Opensky can’t turn this language into text on this computer yet. Type instead, or choose another language.":
+    "Opensky এখনো এই কম্পিউটারে এই ভাষাকে টেক্সটে রূপ দিতে পারে না। এর বদলে টাইপ করুন, অথবা অন্য ভাষা বেছে নিন।",
+  "Your plan has no model that can see the screen yet.":
+    "আপনার প্ল্যানে এখনো এমন কোনো মডেল নেই যা স্ক্রিন দেখতে পারে।",
+  "None of its models can see pictures. Load one that can.":
+    "এর কোনো মডেলই ছবি দেখতে পারে না। যেটি পারে, এমন একটি লোড করুন।",
+  "Couldn’t reach {service}. Check your internet connection, then try again.":
+    "{service}-এ পৌঁছানো যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+  "This key can’t use that model. Choose another one.":
+    "এই key দিয়ে ওই মডেল ব্যবহার করা যায় না। অন্য একটি বেছে নিন।",
+  "This server needs a key, or didn’t accept the one you entered.":
+    "এই সার্ভারের key দরকার, অথবা আপনার দেওয়া key-টি গ্রহণ করেনি।",
+  "This server didn’t list any models. Load one first.":
+    "এই সার্ভার কোনো মডেলের তালিকা দেয়নি। আগে একটি লোড করুন।",
+  "Sees your screen well, and answers quickly.":
+    "আপনার স্ক্রিন ভালোভাবে দেখে, আর দ্রুত উত্তর দেয়।",
+  "Sees your screen well. Billed separately from ChatGPT.":
+    "আপনার স্ক্রিন ভালোভাবে দেখে। ChatGPT থেকে আলাদাভাবে বিল হয়।",
+  "Better at long tasks. Costs more.": "দীর্ঘ কাজে ভালো। খরচ বেশি।",
+  "Hears you directly, so your voice goes to OpenAI.":
+    "সরাসরি আপনার কথা শোনে, তাই আপনার ভয়েস OpenAI-এর কাছে যায়।",
+  "Follows along live. Your voice and screen go to Google.":
+    "লাইভ অনুসরণ করে। আপনার ভয়েস ও স্ক্রিন Google-এর কাছে যায়।",
+  "The earlier version. Also hears you directly.":
+    "আগের সংস্করণ। এটিও সরাসরি আপনার কথা শোনে।",
+  "Your voice stays on this computer.": "আপনার ভয়েস এই কম্পিউটারেই থাকে।",
+  "Anthropic’s small, quick model.": "Anthropic-এর ছোট, দ্রুত মডেল।",
+  "Google’s quick model.": "Google-এর দ্রুত মডেল।",
+  "Your voice and screen go to OpenRouter and Google.":
+    "আপনার ভয়েস ও স্ক্রিন OpenRouter ও Google-এর কাছে যায়।",
+  "Quick, and sees your screen well.": "দ্রুত, আর আপনার স্ক্রিন ভালোভাবে দেখে।",
+  "Better at long tasks. Uses more of your plan.":
+    "দীর্ঘ কাজে ভালো। আপনার প্ল্যান বেশি ব্যবহার করে।",
+  "The most capable. Uses the most of your plan.":
+    "সবচেয়ে সক্ষম। আপনার প্ল্যান সবচেয়ে বেশি ব্যবহার করে।",
+  "Your server": "আপনার সার্ভার",
+  "On-device AI": "ডিভাইসে চলা AI",
+  "Use another AI": "অন্য AI ব্যবহার করুন",
+  "Opensky can’t hear you": "Opensky আপনার কথা শুনতে পাচ্ছে না",
+  "Check that the microphone is on and that Opensky may use it. You can still type.":
+    "মাইক্রোফোন চালু আছে কিনা এবং Opensky তা ব্যবহার করতে পারে কিনা দেখুন। আপনি এখনো টাইপ করতে পারবেন।",
+  "Opensky isn’t allowed to click": "Opensky-কে ক্লিক করার অনুমতি দেওয়া হয়নি",
+  "Turn on “Click and type” and Opensky will finish this for you.":
+    "“ক্লিক ও টাইপ” চালু করুন, Opensky আপনার জন্য এটি শেষ করে দেবে।",
+  "Windows protects this window": "Windows এই উইন্ডোটিকে সুরক্ষিত রাখে",
+  "It’s running as administrator, so Opensky can’t click here. You can do this step, then carry on.":
+    "এটি administrator হিসেবে চলছে, তাই Opensky এখানে ক্লিক করতে পারে না। এই ধাপটি আপনি করে তারপর এগিয়ে যান।",
+  "ChatGPT needs you to sign in": "ChatGPT-তে আপনার সাইন ইন করা দরকার",
+  "Sign in to carry on. Your settings are still here.":
+    "এগিয়ে যেতে সাইন ইন করুন। আপনার সেটিংস এখনো এখানেই আছে।",
+  "You’ve reached your {service} limit":
+    "আপনি আপনার {service} সীমায় পৌঁছে গেছেন",
+  "It comes back when your plan resets. Quick commands still work.":
+    "আপনার প্ল্যান রিসেট হলে এটি ফিরে আসবে। দ্রুত কমান্ড এখনো কাজ করবে।",
+  "Check your credit with {service}, or try again soon. Quick commands still work.":
+    "{service}-এ আপনার ক্রেডিট দেখুন, অথবা শীঘ্রই আবার চেষ্টা করুন। দ্রুত কমান্ড এখনো কাজ করবে।",
+  "{service} didn’t accept your key": "{service} আপনার key গ্রহণ করেনি",
+  "It may have been deleted or replaced. Paste a new one to carry on.":
+    "এটি মুছে ফেলা বা বদলে ফেলা হয়ে থাকতে পারে। এগিয়ে যেতে নতুন একটি পেস্ট করুন।",
+  "Paste a new key": "নতুন key পেস্ট করুন",
+  "Can’t reach {service}": "{service}-এ পৌঁছানো যাচ্ছে না",
+  "Check your internet connection. Quick commands like “Scroll down” still work.":
+    "আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন। “নিচে স্ক্রল করুন”-এর মতো দ্রুত কমান্ড এখনো কাজ করবে।",
+  "Your server isn’t answering": "আপনার সার্ভার সাড়া দিচ্ছে না",
+  "Check that {service} is open on {computer}.":
+    "{computer}-এ {service} খোলা আছে কিনা দেখুন।",
+  "Check that it’s on and on the same network as {computer}.":
+    "এটি চালু আছে এবং {computer}-এর একই নেটওয়ার্কে আছে কিনা দেখুন।",
+  "The model isn’t here yet": "মডেলটি এখনো এখানে আসেনি",
+  "The download needs to finish first. Quick commands already work.":
+    "আগে ডাউনলোড শেষ হতে হবে। দ্রুত কমান্ড ইতিমধ্যে কাজ করে।",
+  "Open the download": "ডাউনলোড খুলুন",
+  "The model on {computer} stopped": "{computer}-এর মডেলটি থেমে গেছে",
+  "Closing other large apps can help. Quick commands still work.":
+    "অন্য বড় অ্যাপ বন্ধ করলে সাহায্য হতে পারে। দ্রুত কমান্ড এখনো কাজ করবে।",
+  "Not sent": "পাঠানো হয়নি",
+  "Not paid": "পরিশোধ করা হয়নি",
+  "Nothing deleted": "কিছুই মুছে ফেলা হয়নি",
+  "Nothing moved": "কিছুই সরানো হয়নি",
+  "Not recorded": "রেকর্ড করা হয়নি",
+  "Not run": "চালানো হয়নি",
+  "“Turn on dark mode”": "“ডার্ক মোড চালু করুন”",
+  "Turn on dark mode": "ডার্ক মোড চালু করুন",
+  "Dark mode is on": "ডার্ক মোড চালু আছে",
+  "Changes a setting without the hunt.": "খুঁজতে না গিয়েই একটি সেটিং বদলে দেয়।",
+  "“Where do I turn on captions?”": "“ক্যাপশন কোথায় চালু করব?”",
+  "Points to it on your screen.": "আপনার স্ক্রিনে সেটি দেখিয়ে দেয়।",
+  "“Where did I go over budget?”": "“আমি কোথায় বাজেট ছাড়িয়ে গেছি?”",
+  "Where did I go over budget?": "আমি কোথায় বাজেট ছাড়িয়ে গেছি?",
+  "Groceries and eating out": "মুদি ও বাইরে খাওয়া",
+  "Reads the sheet in front of you and explains it.":
+    "আপনার সামনের শিটটি পড়ে ব্যাখ্যা করে।",
+  "“Put my screenshots in a folder”": "“আমার স্ক্রিনশটগুলো একটি ফোল্ডারে রাখুন”",
+  "Put my screenshots in a folder": "আমার স্ক্রিনশটগুলো একটি ফোল্ডারে রাখুন",
+  "Moved 9 screenshots": "9টি স্ক্রিনশট সরানো হয়েছে",
+  "Tidies up, and checks before it moves anything.":
+    "গুছিয়ে দেয়, আর কিছু সরানোর আগে যাচাই করে।",
+  "“Fill in this form from the PDF”": "“PDF থেকে এই ফর্মটি পূরণ করুন”",
+  "Copies details from one window to another.":
+    "এক উইন্ডো থেকে অন্য উইন্ডোতে তথ্য কপি করে।",
+  "“What does this error mean?”": "“এই error-এর মানে কী?”",
+  "Tells you in plain words, and what to do next.":
+    "সহজ ভাষায় বলে দেয়, আর এরপর কী করতে হবে তাও জানায়।",
+  "You’re in control": "নিয়ন্ত্রণ আপনার হাতে",
+  "Say or press Stop at any time to end what Opensky is doing.":
+    "Opensky যা করছে তা থামাতে যেকোনো সময় Stop বলুন বা চাপুন।",
+  "Some access is still off": "কিছু অ্যাক্সেস এখনো বন্ধ আছে",
+  "You can turn it on now, or carry on and do it later.":
+    "আপনি এখনই চালু করতে পারেন, অথবা এগিয়ে গিয়ে পরে করতে পারেন।",
+  "Let Opensky help on screen": "Opensky-কে স্ক্রিনে সাহায্য করতে দিন",
+  "macOS asks you to allow two things. Drag Opensky into each list and you’re done.":
+    "macOS দুটি বিষয়ে আপনার অনুমতি চায়। Opensky-কে প্রতিটি তালিকায় টেনে আনুন, তাহলেই হয়ে যাবে।",
+  "Your desktop asks once. Pick a screen, turn on remote interaction, then press Share.":
+    "আপনার ডেস্কটপ একবার জিজ্ঞেস করে। একটি স্ক্রিন বেছে নিন, remote interaction চালু করুন, তারপর Share চাপুন।",
+  "This one happens on your real computer, and it’s easy to undo.":
+    "এটি আপনার আসল কম্পিউটারেই ঘটে, আর সহজেই ফিরিয়ে আনা যায়।",
+  "Ask to switch it back whenever you like.": "যখন চান, ফিরিয়ে আনতে বলুন।",
+  "How do I make text bigger?": "টেক্সট কীভাবে বড় করব?",
+  "Ask how, and it shows you where to click.":
+    "কীভাবে করতে হয় জিজ্ঞেস করুন, কোথায় ক্লিক করতে হবে তা দেখিয়ে দেবে।",
+  "Click it yourself, or ask Opensky to do it.":
+    "নিজে ক্লিক করুন, অথবা Opensky-কে করতে বলুন।",
+  "Before it moves, sends or buys anything, it checks with you.":
+    "কিছু সরানো, পাঠানো বা কেনার আগে আপনার সঙ্গে যাচাই করে।",
+  "That’s all it takes": "এতটুকুই যথেষ্ট",
+  "Opensky always asks before a step like that.":
+    "এমন ধাপের আগে Opensky সবসময় জিজ্ঞেস করে।",
+  "Menu bar": "মেনু বার",
+  Dock: "Dock",
+  Tray: "ট্রে",
+  Taskbar: "টাস্কবার",
+  "Any page": "যেকোনো পেজ",
+  "Any app": "যেকোনো অ্যাপ",
+  "Any keys": "যেকোনো key",
+  "Where you’re typing": "যেখানে আপনি টাইপ করছেন",
+  "Then “Click 6”": "তারপর “Click 6”",
+  "To the clipboard": "ক্লিপবোর্ডে",
+  "Seconds of video": "ভিডিওর সেকেন্ড",
+  "The local model isn’t part of this version of Opensky.":
+    "লোকাল মডেলটি Opensky-এর এই সংস্করণের অংশ নয়।",
+  "I couldn’t locate that control.": "আমি ওই কন্ট্রোলটি খুঁজে পাইনি।",
+  "Ask a follow-up…": "আরও একটি প্রশ্ন করুন…",
+  Send: "পাঠান",
+  "That didn’t work": "সেটি কাজ করেনি",
+  OK: "ঠিক আছে",
+  "Recording, {now} of {total}": "রেকর্ড হচ্ছে, {now} / {total}",
+  Answering: "উত্তর দিচ্ছে",
+  "Press + below the list, then choose Opensky. Finder shows where it is.":
+    "তালিকার নিচে + চাপুন, তারপর Opensky বেছে নিন। Finder দেখিয়ে দেবে এটি কোথায় আছে।",
+  "Drag Opensky into the list": "Opensky-কে তালিকায় টেনে আনুন",
+  "This turns on “Click and type”. Your Mac may ask for Touch ID.":
+    "এতে “ক্লিক ও টাইপ” চালু হয়। আপনার Mac Touch ID চাইতে পারে।",
+  "This turns on “See your screen”. If your Mac offers “Quit & Reopen”, choose it.":
+    "এতে “আপনার স্ক্রিন দেখুন” চালু হয়। আপনার Mac “Quit & Reopen” দিলে সেটি বেছে নিন।",
+  "Not now": "এখন নয়",
+  "Add Opensky to the list": "তালিকায় Opensky যোগ করুন",
+  "Paused. You took over.": "বিরতি দেওয়া হয়েছে। আপনি দায়িত্ব নিয়েছেন।",
+  Paused: "বিরতি দেওয়া হয়েছে",
+  "Carry on": "এগিয়ে যান",
+  Later: "পরে",
+  "You can keep working.": "আপনি কাজ চালিয়ে যেতে পারেন।",
+  "Opensky asks again": "Opensky আবার জিজ্ঞেস করে",
+  "You switched AI, so it checks with you before anything that matters.":
+    "আপনি AI বদলেছেন, তাই গুরুত্বপূর্ণ কিছুর আগে এটি আপনার সঙ্গে যাচাই করে।",
+  Change: "বদলান",
+  Ready: "প্রস্তুত",
+  "Finish setup": "সেটআপ শেষ করুন",
+  "Turn on microphone": "মাইক্রোফোন চালু করুন",
+  "Turn on access": "অ্যাক্সেস চালু করুন",
+  "Stopped. Press Esc again to hide.": "থামানো হয়েছে। লুকাতে আবার Esc চাপুন।",
+  "Opening {name}": "{name} খোলা হচ্ছে",
+  "Saved to Movies": "Movies-এ সংরক্ষণ করা হয়েছে",
+  "Saved to Videos": "Videos-এ সংরক্ষণ করা হয়েছে",
+  "Choose a connection in Settings and save before sharing your screen.":
+    "স্ক্রিন শেয়ার করার আগে সেটিংসে একটি সংযোগ বেছে নিয়ে সংরক্ষণ করুন।",
+  "Didn’t catch that. Try again?": "ঠিকমতো শুনতে পাইনি। আবার চেষ্টা করবেন?",
+  "Connecting to {service}": "{service}-এর সঙ্গে সংযোগ করা হচ্ছে",
+  "Voice couldn’t start": "ভয়েস চালু করা যায়নি",
+  "Type instead": "এর বদলে টাইপ করুন",
+  "Try again": "আবার চেষ্টা করুন",
+  "Looking at your screen": "আপনার স্ক্রিন দেখা হচ্ছে",
+  "Couldn’t find that on your screen.": "আপনার স্ক্রিনে সেটি খুঁজে পাওয়া যায়নি।",
+  "Ask Opensky": "Opensky-কে জিজ্ঞেস করুন",
+  "Stop listening": "শোনা বন্ধ করুন",
+  "Settings…": "সেটিংস…",
+  "Check for updates": "আপডেট আছে কিনা দেখুন",
+  "this Mac": "এই Mac",
+  "this PC": "এই PC",
+  "this computer": "এই কম্পিউটার",
+  Automatic: "স্বয়ংক্রিয়",
+  "Turned off by whoever manages this computer":
+    "এই কম্পিউটারের পরিচালনাকারী বন্ধ করে রেখেছেন",
+  Help: "সাহায্য",
+  "Turn on": "চালু করুন",
+  On: "চালু",
+  Off: "বন্ধ",
+  "To hear you": "আপনার কথা শোনার জন্য",
+  "Click and type": "ক্লিক ও টাইপ",
+  "Only when you ask for something": "শুধু যখন আপনি কিছু চাইবেন",
+  "See your screen": "আপনার স্ক্রিন দেখা",
+  "To find the right button": "সঠিক বোতাম খুঁজতে",
+  "To find the right button, and to check its work":
+    "সঠিক বোতাম খুঁজতে এবং কাজ যাচাই করতে",
+  "Not set up yet": "এখনো সেট আপ হয়নি",
+  "Signed in": "সাইন ইন করা আছে",
+  "On {computer}": "{computer}-এ",
+  "Key from {variable}": "{variable} থেকে Key",
+  "Key saved on {computer}": "{computer}-এ Key সেভ করা আছে",
+  "Your AI": "আপনার AI",
+  Voice: "ভয়েস",
+  "Heard by {service}": "{service} শোনে",
+  "Turned into text on {computer}": "{computer}-এ লেখায় রূপান্তর হয়",
+  "Ask before": "আগে জিজ্ঞেস করে নিন",
+  Access: "অ্যাক্সেস",
+  "Something is off": "কিছু একটা ঠিক নেই",
+  "Everything is on": "সবকিছু চালু আছে",
+  Shortcut: "শর্টকাট",
+  "Not set": "সেট করা নেই",
+  "Show Opensky in": "Opensky কোথায় দেখাবেন",
+  Both: "দুটোই",
+  "Open at login": "লগইনের সময় খুলুন",
+  More: "আরও",
+  "Version {version}": "সংস্করণ {version}",
+  "The one you chose": "আপনার বেছে নেওয়াটি",
+  Switch: "বদলান",
+  "Switch AI": "AI বদলান",
+  Suggested: "প্রস্তাবিত",
+  "More models": "আরও মডেল",
+  Speed: "গতি",
+  "Fast uses more of your plan": "দ্রুত গতিতে আপনার প্ল্যান বেশি খরচ হয়",
+  Normal: "স্বাভাবিক",
+  Fast: "দ্রুত",
+  "Live conversation": "লাইভ কথোপকথন",
+  "Your voice and screen go to {service} while you talk":
+    "কথা বলার সময় আপনার ভয়েস ও স্ক্রিন {service}-এ যায়",
+  "Follows along as you talk. Costs more.":
+    "কথা বলার সঙ্গে সঙ্গে শোনে। খরচ বেশি।",
+  "Looking…": "খুঁজছি…",
+  "Search models": "মডেল খুঁজুন",
+  "Nothing found. Only models that can see are listed.":
+    "কিছু পাওয়া যায়নি। শুধু দেখতে পারে এমন মডেলই তালিকায় আছে।",
+  "Uses the plan you already have": "আপনার বর্তমান প্ল্যানই ব্যবহার করে",
+  "Private and free. One 1.9 GB download.":
+    "ব্যক্তিগত ও ফ্রি। একবার 1.9 GB ডাউনলোড।",
+  "API key": "API key",
+  "OpenAI, Google, OpenRouter, Vercel and more":
+    "OpenAI, Google, OpenRouter, Vercel ও আরও",
+  "OpenAI, Google, OpenRouter, Vercel and more.":
+    "OpenAI, Google, OpenRouter, Vercel ও আরও।",
+  "Your own server": "আপনার নিজের সার্ভার",
+  "On your network or online": "আপনার নেটওয়ার্কে বা অনলাইনে",
+  "Your current AI stays connected until the new one works.":
+    "নতুনটি কাজ না করা পর্যন্ত বর্তমান AI সংযুক্ত থাকবে।",
+  "Say it instead of typing": "টাইপের বদলে বলুন",
+  "You can still type": "আপনি টাইপও করতে পারবেন",
+  "Start listening when Opensky opens": "Opensky খুললেই শোনা শুরু করুন",
+  "{service} hears you directly while you talk.":
+    "কথা বলার সময় {service} সরাসরি আপনার কথা শোনে।",
+  "Speech is turned into text on {computer}. The sound is never saved or sent.":
+    "{computer}-এই কথা লেখায় রূপান্তর হয়। শব্দ কখনো সেভ বা পাঠানো হয় না।",
+  "Search {count} languages": "{count}টি ভাষা খুঁজুন",
+  "Search languages": "ভাষা খুঁজুন",
+  "Switches as you do": "আপনার সঙ্গে সঙ্গে বদলে যায়",
+  "Typing only": "শুধু টাইপিং",
+  "No language with that name.": "এই নামে কোনো ভাষা নেই।",
+  "Moving, sending, buying, deleting or recording.":
+    "সরানো, পাঠানো, কেনা, মুছে ফেলা বা রেকর্ড করা।",
+  "Moving, sending, buying, deleting": "সরানো, পাঠানো, কেনা, মুছে ফেলা",
+  "Every click and keystroke": "প্রতিটি ক্লিক ও কী চাপা",
+  "Slower. You approve each step.": "ধীরগতির। প্রতিটি ধাপে আপনি অনুমতি দেবেন।",
+  Never: "কখনোই না",
+  "Never asks": "কখনো জিজ্ঞেস করে না",
+  "Clicks and typing": "ক্লিক ও টাইপিং",
+  "Opensky acts without checking with you.":
+    "Opensky আপনার কাছে যাচাই না করেই কাজ করে।",
+  "A wrong click could send, buy or delete something. Stop still works at any time.":
+    "ভুল ক্লিকে কিছু পাঠানো, কেনা বা মুছে যেতে পারে। যেকোনো সময় Stop কাজ করবে।",
+  "You can always say or press Stop.": "আপনি সবসময় Stop বলতে বা চাপতে পারবেন।",
+  "The test stays on {computer}.": "পরীক্ষাটি {computer}-এই থাকে।",
+  "Test everything": "সবকিছু পরীক্ষা করুন",
+  "Testing…": "পরীক্ষা চলছে…",
+  "Tested just now. Everything works.":
+    "এইমাত্র পরীক্ষা করা হয়েছে। সবকিছু কাজ করছে।",
+  "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens Opensky.":
+    "আপনার ডেস্কটপ অ্যাপকে এটি সেট করতে দেয় না। এর কীবোর্ড সেটিংসে Opensky খোলার একটি শর্টকাট যোগ করুন।",
+  "Opens and hides Opensky from any app.":
+    "যেকোনো অ্যাপ থেকে Opensky খোলে ও লুকায়।",
+  "What you can say": "আপনি যা বলতে পারেন",
+  "Quick commands that skip your AI": "AI ছাড়াই চলা দ্রুত কমান্ড",
+  Instructions: "নির্দেশনা",
+  "How Opensky should work with you": "Opensky আপনার সঙ্গে কীভাবে কাজ করবে",
+  "Pause when I move the mouse": "আমি মাউস নাড়ালে থামুন",
+  Easily: "সহজে",
+  Less: "কম",
+  "Slower mouse": "ধীর মাউস",
+  "So you can follow along": "যাতে আপনি সঙ্গে সঙ্গে দেখতে পারেন",
+  "Share button names": "বোতামের নাম শেয়ার করুন",
+  "Helps your AI find things. Names can include private text.":
+    "আপনার AI-কে জিনিস খুঁজতে সাহায্য করে। নামে ব্যক্তিগত লেখা থাকতে পারে।",
+  Updates: "আপডেট",
+  "Set up again": "আবার সেট আপ করুন",
+  "These happen right away, without your AI.": "এগুলো AI ছাড়াই সঙ্গে সঙ্গে হয়।",
+  "For example: use metric units, and keep emails short.":
+    "যেমন: মেট্রিক একক ব্যবহার করুন, ইমেল ছোট রাখুন।",
+  "Sent to {service} with your requests. Don’t put passwords here.":
+    "আপনার অনুরোধের সঙ্গে {service}-এ পাঠানো হয়। এখানে পাসওয়ার্ড দেবেন না।",
+  Save: "সেভ করুন",
+  "Opensky checks for updates": "Opensky আপডেট খোঁজে",
+  "Once a day, it asks GitHub if there’s a new version. GitHub sees your internet address, but nothing you say or do.":
+    "দিনে একবার GitHub-কে জিজ্ঞেস করে নতুন সংস্করণ আছে কিনা। GitHub আপনার ইন্টারনেট ঠিকানা দেখতে পায়, কিন্তু আপনি যা বলেন বা করেন তা নয়।",
+  "Keep on": "চালু রাখুন",
+  "Turn off": "বন্ধ করুন",
+  "switching keyboards": "কীবোর্ড বদলানো",
+  "Hold Control, Option or Command and press another key with it.":
+    "Control, Option বা Command ধরে রেখে অন্য একটি কী চাপুন।",
+  "{app} already uses this one. Pick another.":
+    "{app} ইতিমধ্যে এটি ব্যবহার করে। অন্যটি বেছে নিন।",
+  "Another app already uses this one. Pick another.":
+    "অন্য একটি অ্যাপ ইতিমধ্যে এটি ব্যবহার করে। অন্যটি বেছে নিন।",
+  "Keep {keys}": "{keys} রাখুন",
+  "Press the keys you want": "আপনার পছন্দের কীগুলো চাপুন",
+  "Use Control, Option or Command with another key.":
+    "অন্য কী-এর সঙ্গে Control, Option বা Command ব্যবহার করুন।",
+  "Use Ctrl or Alt with another key.": "অন্য কী-এর সঙ্গে Ctrl বা Alt ব্যবহার করুন।",
+  Back: "পেছনে",
+  "Step {now} of {total}": "ধাপ {now} / {total}",
+  "Your computer, by voice": "ভয়েসে আপনার কম্পিউটার",
+  "Say what you want, or type it. Opensky sees your screen and does the clicking.":
+    "যা চান বলুন বা টাইপ করুন। Opensky আপনার স্ক্রিন দেখে ক্লিক করে দেয়।",
+  "Set up Opensky": "Opensky সেট আপ করুন",
+  "Voice needs one more step": "ভয়েসের জন্য আরেকটি ধাপ বাকি",
+  "The built-in voice isn’t in the Linux app yet. You can add it with a short guide, or type for now.":
+    "Linux অ্যাপে এখনো বিল্ট-ইন ভয়েস নেই। ছোট একটি গাইড দিয়ে যোগ করতে পারেন, অথবা আপাতত টাইপ করুন।",
+  "Open the guide": "গাইডটি খুলুন",
+  "Type for now": "আপাতত টাইপ করুন",
+  "The microphone is off": "মাইক্রোফোন বন্ধ আছে",
+  "Microphone is off": "মাইক্রোফোন বন্ধ",
+  "Wrong button? Easy to fix. macOS only asks once, so the switch is now in System Settings. Opensky takes you straight to it.":
+    "ভুল বোতাম চেপেছেন? ঠিক করা সহজ। macOS শুধু একবারই জিজ্ঞেস করে, তাই সুইচটি এখন System Settings-এ আছে। Opensky আপনাকে সরাসরি সেখানে নিয়ে যাবে।",
+  "Windows keeps the switch in Settings. Opensky takes you straight to it.":
+    "Windows সুইচটি Settings-এ রাখে। Opensky আপনাকে সরাসরি সেখানে নিয়ে যাবে।",
+  "Let Opensky hear you": "Opensky-কে আপনার কথা শুনতে দিন",
+  "Press the button, then choose Allow when your Mac asks. Your speech turns into text right on this Mac.":
+    "বোতামটি চাপুন, তারপর Mac জিজ্ঞেস করলে Allow বেছে নিন। আপনার কথা এই Mac-এই লেখায় রূপান্তর হয়।",
+  "Press the button and start talking. Your speech turns into text right on this computer.":
+    "বোতামটি চাপুন আর বলা শুরু করুন। আপনার কথা এই কম্পিউটারেই লেখায় রূপান্তর হয়।",
+  "Continue without voice": "ভয়েস ছাড়া এগিয়ে যান",
+  "Open Microphone Settings": "মাইক্রোফোন সেটিংস খুলুন",
+  "Things you can say": "আপনি যা যা বলতে পারেন",
+  "Say {phrase}": "বলুন: {phrase}",
+  "Type {phrase}": "টাইপ করুন: {phrase}",
+  "Go ahead. It’s listening.": "বলুন। শুনছে।",
+  Skip: "এড়িয়ে যান",
+  "Nothing yet. Check that the right microphone is selected, or skip this.":
+    "এখনো কিছু শোনা যায়নি। সঠিক মাইক্রোফোন বেছে নেওয়া আছে কিনা দেখুন, অথবা এটি এড়িয়ে যান।",
+  "Choose your AI": "আপনার AI বেছে নিন",
+  "It reads your screen and works out the steps. You can switch any time.":
+    "এটি আপনার স্ক্রিন পড়ে ধাপগুলো বের করে। যেকোনো সময় বদলাতে পারবেন।",
+  "Use ChatGPT": "ChatGPT ব্যবহার করুন",
+  "Sign in with the account you have. Requests count toward your plan.":
+    "আপনার অ্যাকাউন্ট দিয়ে sign in করুন। অনুরোধগুলো আপনার plan-এর মধ্যে গণনা হবে।",
+  "Best for most people": "বেশিরভাগ মানুষের জন্য সেরা",
+  "Keep it on {computer}": "{computer}-এই রাখুন",
+  "Use an API key": "API key ব্যবহার করুন",
+  "Connect your own server": "নিজের server সংযোগ করুন",
+  "On your network or online, if it’s OpenAI compatible.":
+    "আপনার network-এ বা online-এ, যদি এটি OpenAI compatible হয়।",
+  "Keep {service}": "{service} রাখুন",
+  "Decide later": "পরে সিদ্ধান্ত নিন",
+  "Only when it matters": "শুধু যখন দরকার",
+  "Click “{name}”?": "“{name}”-এ click করবেন?",
+  "Double-click “{name}”?": "“{name}”-এ double-click করবেন?",
+  "Right-click “{name}”?": "“{name}”-এ right-click করবেন?",
+  "Opensky will press {keys} in {app}.": "Opensky {app}-এ {keys} চাপবে।",
+  "Opensky will press {keys}.": "Opensky {keys} চাপবে।",
+  "Opensky will click “{name}” in {app}.":
+    "Opensky {app}-এ “{name}”-এ click করবে।",
+  "Opensky will click “{name}”.": "Opensky “{name}”-এ click করবে।",
+  "Opensky can’t read what this button does. Check the picture first.":
+    "Opensky এই button-টি কী করে তা পড়তে পারছে না। আগে ছবিটা দেখে নিন।",
+  "Pay for this?": "এটার জন্য payment করবেন?",
+  "Don’t pay": "Payment করবেন না",
+  "Delete this?": "এটি delete করবেন?",
+  "Keep it": "রেখে দিন",
+  "Send this?": "এটি পাঠাবেন?",
+  "Don’t send": "পাঠাবেন না",
+  "Run this command?": "এই command-টি চালাবেন?",
+  "Don’t run": "চালাবেন না",
+  "Move or rename this?": "এটি move বা rename করবেন?",
+  "Record your screen for {seconds} seconds?":
+    "{seconds} seconds ধরে আপনার screen record করবেন?",
+  "Video only, no sound. It saves to your Movies folder.":
+    "শুধু video, কোনো শব্দ নয়। এটি আপনার Movies folder-এ save হবে।",
+  "Video only, no sound. It saves to your Videos folder.":
+    "শুধু video, কোনো শব্দ নয়। এটি আপনার Videos folder-এ save হবে।",
+  "Copy a picture of your screen?": "আপনার screen-এর ছবি copy করবেন?",
+  "It replaces what’s on your clipboard.":
+    "এটি আপনার clipboard-এ যা আছে তা বদলে দেবে।",
+  "Type this?": "এটি type করবেন?",
+  "Press {keys}?": "{keys} চাপবেন?",
+  "In {app}.": "{app}-এ।",
+  "This can give access or accept terms.":
+    "এতে access দেওয়া বা শর্ত মেনে নেওয়া হতে পারে।",
+  "Click here?": "এখানে click করবেন?",
+  Allow: "অনুমতি দিন",
+  "Click Allow or press {keys}. Voice can’t approve this.":
+    "Allow-এ click করুন বা {keys} চাপুন। Voice দিয়ে এটি অনুমোদন করা যাবে না।",
+  "Click Allow to continue. Voice can’t approve this.":
+    "চালিয়ে যেতে Allow-এ click করুন। Voice দিয়ে এটি অনুমোদন করা যাবে না।",
+  "Say “Allow” or “{no}”": "“Allow” বা “{no}” বলুন",
+  "{keys} allows. Esc cancels.":
+    "{keys} চাপলে অনুমতি মিলবে। Esc চাপলে বাতিল হবে।",
+  "Waiting for you": "আপনার জন্য অপেক্ষা করছে",
+  "Scroll to the end first": "আগে শেষ পর্যন্ত scroll করুন",
+  "Starting voice…": "Voice শুরু হচ্ছে…",
+  "Part of Opensky’s voice is missing. Install Opensky again to use it. You can still type.":
+    "Opensky-এর voice-এর একটি অংশ নেই। এটি ব্যবহার করতে Opensky আবার install করুন। আপনি তবু type করতে পারবেন।",
+  "Voice couldn’t start. Try again, or reopen Opensky. You can still type.":
+    "Voice শুরু করা যায়নি। আবার চেষ্টা করুন, অথবা Opensky আবার খুলুন। আপনি তবু type করতে পারবেন।",
+  "Voice stopped unexpectedly. Try again.":
+    "Voice হঠাৎ থেমে গেছে। আবার চেষ্টা করুন।",
+  "Choose TrustedRouter for this key.": "এই key-এর জন্য TrustedRouter বেছে নিন।",
+  "Try scroll, screenshot, open or label.":
+    "scroll, screenshot, open বা label চেষ্টা করুন।",
+  "Paused · The target changed. Ask again.":
+    "থামানো হয়েছে · লক্ষ্য বদলে গেছে। আবার বলুন।",
+  "Focus a window before opening Opensky.":
+    "Opensky খোলার আগে একটি window-তে focus করুন।",
+  "Use one active display on niri or Sway.":
+    "niri বা Sway-তে একটি active display ব্যবহার করুন।",
+  "Check your niri or Sway session.": "আপনার niri বা Sway session পরীক্ষা করুন।",
+  "Cannot read the Wayland session.": "Wayland session পড়া যাচ্ছে না।",
+  "Display changed. Ask again.": "Display বদলে গেছে। আবার বলুন।",
+  Marked: "চিহ্নিত করা হয়েছে",
+  "Say or type “click 1” or “hide numbers”.":
+    "“click 1” বা “hide numbers” বলুন বা type করুন।",
+  "Numbers hidden.": "নম্বরগুলো লুকানো হয়েছে।",
+  "No matching number. Try “show numbers”.":
+    "মিলে এমন নম্বর নেই। “show numbers” চেষ্টা করুন।",
+  "No supported controls found in the active window.":
+    "Active window-তে সমর্থিত কোনো control পাওয়া যায়নি।",
+  "Stop live sharing before showing numbers.":
+    "নম্বর দেখানোর আগে live sharing বন্ধ করুন।",
+  Language: "ভাষা",
+  "OpenAI-compatible API": "OpenAI-compatible API",
+  "These steps came back as text and didn’t run. Choose a model that supports native tool calls.":
+    "এই ধাপগুলো text হিসেবে ফিরে এসেছে এবং চলেনি। Native tool call সমর্থন করে এমন একটি model বেছে নিন।",
+  "Allow Accessibility to click and type.":
+    "Click ও type করতে Accessibility-র অনুমতি দিন।",
+  "Standard apps only. Windows protects elevated windows.":
+    "শুধু standard app। Windows elevated window সুরক্ষিত রাখে।",
+  "Use GNOME, Hyprland or an X11 session.":
+    "GNOME, Hyprland বা X11 session ব্যবহার করুন।",
+  "Choose a display and turn on “Allow Remote Interaction”.":
+    "একটি display বেছে নিন এবং “Allow Remote Interaction” চালু করুন।",
+  "Uses the same GNOME permission as desktop control.":
+    "Desktop control-এর মতোই একই GNOME permission ব্যবহার করে।",
+  "Hyprland tools found. Use one display.":
+    "Hyprland tools পাওয়া গেছে। একটি display ব্যবহার করুন।",
+  "X11 input via xdotool.": "xdotool দিয়ে X11 input।",
+  "Install grim to capture your display.":
+    "আপনার display capture করতে grim install করুন।",
+  "Ask Opensky…": "Opensky-কে জিজ্ঞাসা করুন…",
+  Command: "নির্দেশ",
+  Settings: "সেটিংস",
+  Stop: "থামান",
+  Model: "Model",
+  Microphone: "মাইক্রোফোন",
+  Continue: "চালিয়ে যান",
+  "Start listening": "শোনা শুরু করুন",
+  Cancel: "বাতিল করুন",
+  "whisper-server at {url} timed out. Wait for the model to load, then refresh.":
+    "{url}-এ whisper-server-এর সময় শেষ হয়ে গেছে। Model load হওয়া পর্যন্ত অপেক্ষা করুন, তারপর refresh করুন।",
+  "Cannot reach whisper-server at {url}. Start it on this computer. You can still type.":
+    "{url}-এ whisper-server-এ পৌঁছানো যাচ্ছে না। এই computer-এ এটি চালু করুন। আপনি তবু type করতে পারবেন।",
+  "The service at {url} did not report ready. Check the whisper-server port and model.":
+    "{url}-এর service প্রস্তুত বলে জানায়নি। whisper-server-এর port ও model পরীক্ষা করুন।",
+  "Choose a model first.": "আগে একটি model বেছে নিন।",
+  Listening: "শুনছি",
+  Working: "কাজ করছি",
+  "Quit Opensky": "Opensky বন্ধ করুন",
+  "Opensky · Sharing screen and microphone":
+    "Opensky · Screen ও microphone share করা হচ্ছে",
+  "Opensky · Listening": "Opensky · শুনছি",
+  "Opensky · Working": "Opensky · কাজ করছি",
+  "Listening…": "শুনছি…",
+  "Whisper didn’t recognize a command. Try again or type it.":
+    "Whisper কোনো নির্দেশ চিনতে পারেনি। আবার চেষ্টা করুন বা type করুন।",
+  Done: "সম্পন্ন",
+  "Screenshot copied": "Screenshot copy করা হয়েছে",
+  "Connecting to ChatGPT…": "ChatGPT-তে সংযোগ করা হচ্ছে…",
+  "The Gemini Live connection was refused. Check your network or proxy settings.":
+    "Gemini Live সংযোগ প্রত্যাখ্যান করা হয়েছে। আপনার network বা proxy settings পরীক্ষা করুন।",
+  "Could not reach Gemini Live. Check your network or proxy settings.":
+    "Gemini Live-এ পৌঁছানো যায়নি। আপনার network বা proxy settings পরীক্ষা করুন।",
+  "Could not verify the Gemini Live server certificate. Check your device clock or contact your network administrator.":
+    "Gemini Live server certificate যাচাই করা যায়নি। আপনার device-এর ঘড়ি পরীক্ষা করুন বা network administrator-এর সঙ্গে যোগাযোগ করুন।",
+  "Gemini Live connection failed. Try again.":
+    "Gemini Live সংযোগ ব্যর্থ হয়েছে। আবার চেষ্টা করুন।",
+  "{provider} timed out. Try again.":
+    "{provider}-এর সময় শেষ হয়ে গেছে। আবার চেষ্টা করুন।",
+  "The response from {provider} ended early. Check your connection.":
+    "{provider} থেকে উত্তর আগেই শেষ হয়ে গেছে। আপনার সংযোগ পরীক্ষা করুন।",
+  "Could not resolve {provider}. Check your network and DNS.":
+    "{provider} resolve করা যায়নি। আপনার network ও DNS পরীক্ষা করুন।",
+  "The {provider} connection was refused. Check your network or proxy settings.":
+    "{provider} সংযোগ প্রত্যাখ্যান করা হয়েছে। আপনার network বা proxy settings পরীক্ষা করুন।",
+  "Could not reach {provider}. Check your network or proxy settings.":
+    "{provider}-এ পৌঁছানো যায়নি। আপনার network বা proxy settings পরীক্ষা করুন।",
+  "Could not verify the {provider} server certificate. Check your device clock or contact your network administrator.":
+    "{provider} server certificate যাচাই করা যায়নি। আপনার device-এর ঘড়ি পরীক্ষা করুন বা network administrator-এর সঙ্গে যোগাযোগ করুন।",
+  "{provider} request failed. Check your network and API key.":
+    "{provider} অনুরোধ ব্যর্থ হয়েছে। আপনার network ও API key পরীক্ষা করুন।",
+  "OpenAI Realtime connection timed out. Try again.":
+    "OpenAI Realtime সংযোগের সময় শেষ হয়ে গেছে। আবার চেষ্টা করুন।",
+  "Could not resolve OpenAI Realtime. Check your network and DNS.":
+    "OpenAI Realtime resolve করা যায়নি। আপনার network ও DNS পরীক্ষা করুন।",
+  "Could not reach OpenAI Realtime. Check your network or proxy settings.":
+    "OpenAI Realtime-এ পৌঁছানো যায়নি। আপনার network বা proxy settings পরীক্ষা করুন।",
+  "Could not verify the OpenAI Realtime server certificate. Check your device clock or contact your network administrator.":
+    "OpenAI Realtime server certificate যাচাই করা যায়নি। আপনার device-এর ঘড়ি পরীক্ষা করুন বা network administrator-এর সঙ্গে যোগাযোগ করুন।",
+  "OpenAI Realtime connection failed. Try again.":
+    "OpenAI Realtime সংযোগ ব্যর্থ হয়েছে। আবার চেষ্টা করুন।",
+  "OpenAI Realtime is temporarily unavailable. Try again shortly.":
+    "OpenAI Realtime সাময়িকভাবে পাওয়া যাচ্ছে না। কিছুক্ষণ পরে আবার চেষ্টা করুন।",
+  "Check your OpenAI API key.": "আপনার OpenAI API key পরীক্ষা করুন।",
+  "Check your OpenAI API key and access to this Realtime model.":
+    "আপনার OpenAI API key এবং এই Realtime model-এ access পরীক্ষা করুন।",
+  "OpenAI rate limit or quota reached. Check your usage and try again.":
+    "OpenAI rate limit বা quota পূর্ণ হয়েছে। আপনার usage পরীক্ষা করে আবার চেষ্টা করুন।",
+  "OpenAI Realtime refused the connection.":
+    "OpenAI Realtime সংযোগ প্রত্যাখ্যান করেছে।",
+  "Local Whisper took more than {seconds} seconds. Try a shorter command or a smaller Whisper model.":
+    "Local Whisper {seconds} seconds-এর বেশি সময় নিয়েছে। ছোট নির্দেশ বা ছোট Whisper model চেষ্টা করুন।",
+  "The local model took more than {seconds} seconds to reply. Try a smaller model or a shorter request.":
+    "Local model উত্তর দিতে {seconds} seconds-এর বেশি সময় নিয়েছে। ছোট model বা ছোট অনুরোধ চেষ্টা করুন।",
+  "Enter a base URL like https://gateway.example.com/v1 without credentials, a query or a fragment.":
+    "Credentials, query বা fragment ছাড়া https://gateway.example.com/v1-এর মতো একটি base URL দিন।",
+  "Enter the base URL without repeated /chat/completions paths.":
+    "বারবার /chat/completions path ছাড়া base URL দিন।",
+  "Install a local vision model in Ollama.":
+    "Ollama-তে একটি local vision model install করুন।",
+  "Start Ollama to list installed models.":
+    "Install করা model-গুলোর তালিকা দেখতে Ollama চালু করুন।",
+  "This Studio model can’t see the screen. For Qwen4, choose 10 GB Memory Saver or turn it off.":
+    "এই Studio model screen দেখতে পারে না। Qwen4-এর জন্য 10 GB Memory Saver বেছে নিন বা এটি বন্ধ করুন।",
+  "Paused · You took control": "থামানো হয়েছে · আপনি নিয়ন্ত্রণ নিয়েছেন",
+  "Unknown connection.": "অজানা সংযোগ।",
+  "Use a locally installed model.":
+    "Local-ভাবে install করা একটি model ব্যবহার করুন।",
+  "Select a supported Gemini Live model.":
+    "সমর্থিত একটি Gemini Live model বেছে নিন।",
+  "The environment key is active.": "Environment key সক্রিয় আছে।",
+  "Choose Vercel AI Gateway for this key.":
+    "এই key-এর জন্য Vercel AI Gateway বেছে নিন।",
+  "Use a Vercel AI Gateway API key.": "Vercel AI Gateway API key ব্যবহার করুন।",
+  "Choose OpenRouter for this key.": "এই key-এর জন্য OpenRouter বেছে নিন।",
+  "Use an OpenRouter key beginning with sk-or-.":
+    "sk-or- দিয়ে শুরু হওয়া একটি OpenRouter key ব্যবহার করুন।",
+  "Use a Gemini API key from Google AI Studio.":
+    "Google AI Studio থেকে Gemini API key ব্যবহার করুন।",
+  "Unlock the system key store or set both OPENSKY_CUSTOM_BASE_URL and OPENSKY_CUSTOM_API_KEY.":
+    "System key store unlock করুন অথবা OPENSKY_CUSTOM_BASE_URL ও OPENSKY_CUSTOM_API_KEY দুটোই set করুন।",
+  "Unexpected sign-in location.": "অপ্রত্যাশিত sign-in location।",
+  "Microphone access is restricted by this Mac’s policy.":
+    "এই Mac-এর policy অনুযায়ী microphone access সীমাবদ্ধ।",
+  "Turn on Opensky in System Settings → Privacy & Security → Microphone. Then quit and reopen Opensky.":
+    "System Settings → Privacy & Security → Microphone-এ Opensky চালু করুন। তারপর Opensky বন্ধ করে আবার খুলুন।",
+};
+
 const simplifiedChinese = {
   "Opensky did the first part, but can’t tell if it’s finished. Check the screen, then ask for the next step.":
     "Opensky 已完成第一部分，但无法确定是否已全部完成。请查看屏幕，然后提出下一步。",
@@ -2266,12 +3022,14 @@ const traditionalChinese = {
 
 const translations = {
   __proto__: null,
+  bn: bengali,
   ko: korean,
   "zh-Hans": simplifiedChinese,
   "zh-Hant": traditionalChinese,
 };
 
 function language(locale) {
+  if (/^bn(?:[-_]|$)/i.test(locale)) return "bn";
   if (/^ko(?:[-_]|$)/i.test(locale)) return "ko";
   if (!/^zh(?:[-_]|$)/i.test(locale)) return "en";
   // A script subtag takes precedence over the region (e.g. zh-Hans-HK).
@@ -2332,6 +3090,7 @@ if (typeof module !== "undefined")
     translate,
     translateDocument,
     tables: {
+      bn: bengali,
       ko: korean,
       "zh-Hans": simplifiedChinese,
       "zh-Hant": traditionalChinese,

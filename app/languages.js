@@ -17,7 +17,7 @@ const otherCodes = `ab ace ak ast awa az-Arab bal ban bem bho bm brx ckb co cv
  doi dyo dv dz ee eo ff fil fon fy ga gd gom gsw hil hmn ig ilo jv kab kam kg
  ki kok kr ks ku ky lg lu lua luo mai mni mos nd nds new nso ny om or os pcm
  raj rn rw sat sc scn se sg ss st syr ti tn ts ug ve wal wo xh yue za zgh zu
- zh-Hans zh-Hant pt-BR pt-PT sr-Latn pa-Arab nb hi-Latn`.split(/\s+/);
+ zh-Hans zh-Hant pt-BR pt-PT sr-Latn pa-Arab nb hi-Latn bn-Latn`.split(/\s+/);
 
 const writingSystems = {
   "zh-Hans": "Simplified Chinese",
@@ -26,7 +26,11 @@ const writingSystems = {
   "pa-Arab": "Punjabi (Shahmukhi)",
   "az-Arab": "Azerbaijani (Arabic script)",
   "hi-Latn": "Hinglish",
+  bn: "Bangla (Bengali)",
+  "bn-Latn": "Banglish (Bangla in Latin letters)",
 };
+// Romanized modes are named the way their speakers type them.
+const romanized = { "hi-Latn": "Hinglish", "bn-Latn": "Banglish" };
 const aliases = { fil: "tl", jv: "jw", nb: "no" };
 const supported = new Set([...whisperCodes, ...otherCodes]);
 for (const code of ["tl", "jw", "no"]) supported.delete(code);
@@ -50,13 +54,17 @@ function languageInstructions(value) {
   const rule =
     id === "hi-Latn"
       ? "Understand spoken and typed requests in Hindi, English or Hinglish. Always reply in Hinglish: natural spoken Hindi mixed with English words, written only in Latin (Roman) letters, never in Devanagari."
-      : id === "auto"
-        ? "Reply in the language of the latest spoken or typed request, regardless of the screen language."
-        : "Expect spoken and typed requests in " +
-          name(id) +
-          " and reply in " +
-          name(id) +
-          ".";
+      : id === "bn-Latn"
+        ? "Understand spoken and typed requests in Bangla, English or Banglish. Always reply in Banglish (Bangla in Latin letters): natural spoken Bangla mixed with English words, written only in Latin (Roman) letters, never in Bengali script."
+        : id === "bn"
+          ? "Understand spoken and typed requests in Bangla (Bengali), English or Banglish (Bangla in Latin letters). Always reply in Bangla (Bengali), written in Bengali script."
+          : id === "auto"
+            ? "Reply in the language of the latest spoken or typed request, regardless of the screen language."
+            : "Expect spoken and typed requests in " +
+              name(id) +
+              " and reply in " +
+              name(id) +
+              ".";
   return (
     rule +
     " Honor explicit language requests. Preserve literal text, names and UI labels. Keep tool names, parameters, app IDs and shortcut keys unchanged."
@@ -72,6 +80,7 @@ function phraseId(id) {
 // keep the selected script for examples, status text and model replies.
 function shortcutLanguage(id) {
   if (id === "hi-Latn") return "hi";
+  if (id === "bn-Latn") return "bn";
   return id === "zh-Hant" ? "zh" : phraseId(id);
 }
 function normalize(text) {
@@ -120,12 +129,11 @@ function languageCatalog() {
     .map((id) => {
       const label = name(id);
       const native =
-        writingSystems[id] === "Hinglish"
-          ? "Hinglish"
-          : new Intl.DisplayNames(id, {
-              type: "language",
-              fallback: "none",
-            }).of(id);
+        romanized[id] ||
+        new Intl.DisplayNames(id, {
+          type: "language",
+          fallback: "none",
+        }).of(id);
       const row = phrases[phraseId(id)];
       const examples =
         row &&

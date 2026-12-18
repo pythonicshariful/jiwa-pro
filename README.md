@@ -8,8 +8,8 @@
 
 Control your desktop in **Hindi, English, Hinglish, Bangla or Banglish**. Ask Jiwa to open an app, type a note or scroll through a page while you keep your hands free.
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Windows-Setup.exe)
-[![Mac releases](https://img.shields.io/badge/Releases-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AryaBandhu/jiwa/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/pythonicshariful/jiwa-pro/releases/latest/download/Jiwa-Windows-Setup.exe)
+[![Mac releases](https://img.shields.io/badge/Releases-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/pythonicshariful/jiwa-pro/releases/latest)
 
 <img src="media/hero.png" alt="Jiwa dashboard, floating bar and status cards" />
 
@@ -19,11 +19,11 @@ Control your desktop in **Hindi, English, Hinglish, Bangla or Banglish**. Ask Ji
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| **Windows 10/11** (64-bit) | [Jiwa-Windows-Setup.exe](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Windows-Setup.exe) | Installer. Adds Jiwa to the Start menu. |
-| **Windows** (portable) | [Jiwa-Windows-Portable.zip](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Windows-Portable.zip) | Unzip anywhere and run `Jiwa.exe`. No install. |
-| **macOS** (Apple silicon M1–M4) | [Check Mac availability](https://github.com/AryaBandhu/jiwa/releases/latest) | Look for `Jiwa-Mac-AppleSilicon.dmg` under Assets. |
+| **Windows 10/11** (64-bit) | [Jiwa-Windows-Setup.exe](https://github.com/pythonicshariful/jiwa-pro/releases/latest/download/Jiwa-Windows-Setup.exe) | Installer. Adds Jiwa to the Start menu. |
+| **Windows** (portable) | [Jiwa-Windows-Portable.zip](https://github.com/pythonicshariful/jiwa-pro/releases/latest/download/Jiwa-Windows-Portable.zip) | Unzip anywhere and run `Jiwa.exe`. No install. |
+| **macOS** (Apple silicon M1–M4) | [Check Mac availability](https://github.com/pythonicshariful/jiwa-pro/releases/latest) | Look for `Jiwa-Mac-AppleSilicon.dmg` under Assets. |
 
-All versions are on the [Releases page](https://github.com/AryaBandhu/jiwa/releases).
+All versions are on the [Releases page](https://github.com/pythonicshariful/jiwa-pro/releases).
 
 ### First launch
 
@@ -78,8 +78,8 @@ The Windows build is unsigned and the Mac build is not notarized. Check the sour
 You need [Node.js 22.13+](https://nodejs.org) and Git.
 
 ```bash
-git clone https://github.com/AryaBandhu/jiwa.git
-cd jiwa
+git clone https://github.com/pythonicshariful/jiwa-pro.git
+cd jiwa-pro
 npm ci
 npm start            # run Jiwa in development
 npm test             # run the tests

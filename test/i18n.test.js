@@ -1,6 +1,11 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { language, translate, translateDocument } = require("../app/i18n");
+const {
+  language,
+  translate,
+  translateDocument,
+  uiLanguageFor,
+} = require("../app/i18n");
 
 test("Bangla and Korean regional variants select their UI and unsupported locales fall back to English", () => {
   for (const locale of ["bn", "bn-BD", "bn_IN", "BN-bd"])
@@ -159,4 +164,25 @@ test("data that is shown later is translated too", () => {
   for (const [locale, table] of Object.entries(tables))
     for (const text of shown)
       assert.ok(Object.hasOwn(table, text), locale + ": " + text);
+});
+
+test("the interface follows the picked language, then the system language", () => {
+  assert.equal(uiLanguageFor("bn", "en-US"), "bn");
+  assert.equal(uiLanguageFor("bn-Latn", "en-US"), "bn");
+  assert.equal(uiLanguageFor("ko", "en-US"), "ko");
+  assert.equal(uiLanguageFor("zh-Hant", "en-US"), "zh-Hant");
+  assert.equal(uiLanguageFor("hi-Latn", "en-US"), "en");
+  assert.equal(uiLanguageFor("auto", "bn-BD"), "bn");
+  assert.equal(uiLanguageFor("auto", "en-US"), "en");
+});
+
+test("a failure sheet keeps the actual reason under the friendly words", () => {
+  const { trouble } = require("../app/trouble");
+  const tr = (text, values = {}) =>
+    text.replace("{service}", values.service || "Google");
+  const page = trouble(
+    "Gemini Live disconnected (1011: quota exceeded). Start again to reconnect.",
+    { connection: "gemini", platform: "win32", tr },
+  );
+  assert.match(page.text, /1011: quota exceeded/);
 });

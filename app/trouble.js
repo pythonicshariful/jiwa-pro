@@ -124,10 +124,18 @@ function trouble(message, { connection, platform, tr, original = message }) {
   const page = pages[id];
   const values = { service, computer };
   const button = (b) => b && { ...b, label: tr(b.label) };
+  // Keep the actual reason under the friendly words, so a failure can be
+  // diagnosed from a screenshot instead of guessing.
+  const detail = tr(message);
+  const text =
+    id === "other"
+      ? detail
+      : tr(page.text, values) +
+        (detail && !tr(page.text, values).includes(detail) ? " " + detail : "");
   return {
     id,
     title: tr(page.title, values),
-    text: id === "other" ? tr(message) : tr(page.text, values),
+    text,
     left: button(page.left),
     right: button(page.right),
   };

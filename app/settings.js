@@ -733,6 +733,9 @@ function settingsBack() {
 // Draw the open page again when something changed, but keep the place, what
 // is being typed and the focused control.
 function applyPrefs(next) {
+  // Picking a language in Settings switches the interface to it right away.
+  if (prefs && next.locale && next.locale !== prefs.locale)
+    setUiLanguage(next.locale);
   prefs = next;
   input.lang = prefs.language === "auto" ? "" : prefs.language;
   refresh();

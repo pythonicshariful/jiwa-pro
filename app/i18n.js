@@ -3038,6 +3038,17 @@ function language(locale) {
     : "zh-Hans";
 }
 
+// The interface follows the language picked in Settings when a translation
+// exists for it (Bangla and Banglish both read in Bengali script), and the
+// system language otherwise.
+function uiLanguageFor(selected, system) {
+  if (selected === "bn" || selected === "bn-Latn") return "bn";
+  if (selected === "ko") return "ko";
+  if (selected === "zh" || selected === "zh-Hans") return "zh-Hans";
+  if (selected === "zh-Hant") return "zh-Hant";
+  return language(system);
+}
+
 function translate(locale, text, values = {}) {
   if (typeof text !== "string") return text;
   const messages = translations[locale];
@@ -3087,6 +3098,7 @@ function setUiLanguage(locale) {
 if (typeof module !== "undefined")
   module.exports = {
     language,
+    uiLanguageFor,
     translate,
     translateDocument,
     tables: {

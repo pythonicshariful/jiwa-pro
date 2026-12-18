@@ -208,7 +208,9 @@ class Gemini {
         fail(
           {
             401: "Check your Gemini Live provider key.",
-            402: "OpenRouter needs more credits.",
+            402: this.direct
+              ? "Google needs more credits for this key."
+              : "OpenRouter needs more credits.",
             403: "Check your API key and access to this Live model.",
             429: "Gemini Live rate limit reached. Try again shortly.",
             503: "Gemini Live is temporarily unavailable. Try again shortly.",
@@ -216,13 +218,24 @@ class Gemini {
             "Gemini Live refused the connection (" + res.statusCode + ").",
         );
       });
-      ws.on("close", (code) =>
+      ws.on("close", (code, reason) => {
+        // The server's own words say why; keep them, minus anything key-like.
+        const detail = String(reason || "")
+          .replace(/(?:AIza|AQ\.|sk-)[A-Za-z0-9._-]+/g, "…")
+          .slice(0, 200)
+          .trim();
         fail(
           code === 1008 || code === 1007
-            ? "Check your API key and access to " + this.model + "."
-            : "Gemini Live disconnected. Start again to reconnect.",
-        ),
-      );
+            ? "Check your API key and access to " +
+                this.model +
+                (detail ? " (" + detail + ")" : "") +
+                "."
+            : "Gemini Live disconnected (" +
+                code +
+                (detail ? ": " + detail : "") +
+                "). Start again to reconnect.",
+        );
+      });
       ws.on("message", (data) => {
         if (!current()) return;
         let event;

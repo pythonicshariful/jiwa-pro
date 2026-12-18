@@ -112,8 +112,12 @@ const {
   alignWindowsPointer,
   typeWindowsText,
 } = require("./input-guard");
-const { language, translate } = require("./i18n");
+const { language, translate, uiLanguageFor } = require("./i18n");
 let locale = "en";
+let systemLocale = "en";
+const refreshLocale = () => {
+  locale = uiLanguageFor(config.language, systemLocale);
+};
 const tr = (text, values) =>
   translate(locale, text, values).replaceAll("Opensky", "Jiwa");
 const jiwa = require("./jiwa");
@@ -510,6 +514,7 @@ function change(name, value) {
   if (name === "autoListen" && value && config.voice === false)
     throw Error("Turn on Voice first.");
   write(next);
+  if (name === "language") refreshLocale();
   if (name === "automaticUpdates" && !hub) updates.schedule(value);
   if (name === "show") applyPresence();
   // These shape a session, so the next request starts a new one.
@@ -2244,7 +2249,8 @@ if (relaunch) {
 else
   app.whenReady().then(() => {
     startedAtLogin = login.launchedAtLogin();
-    locale = language(app.getPreferredSystemLanguages()[0] || app.getLocale());
+    systemLocale = app.getPreferredSystemLanguages()[0] || app.getLocale();
+    locale = language(systemLocale);
     configPath = path.join(app.getPath("userData"), "preferences.json");
     if (driver.gnome) {
       const file = path.join(app.getPath("userData"), "gnome-session");
@@ -2272,6 +2278,7 @@ else
         console.warn("Could not read preferences. Using defaults.");
       }
     }
+    refreshLocale();
     packagedWhisper();
     useConnectorFolder(path.join(app.getPath("userData"), "connector"));
     // Voice works with every model here. Keep the choice of anyone who made one.
